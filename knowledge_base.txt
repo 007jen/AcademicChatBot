@@ -1,0 +1,21 @@
+# ACADEMIC RULES & FAQs
+
+## Syllabus
+- The complete syllabus for all courses can be found on the Student Portal under the 'Academics' tab.
+- Computer Science 101 covers Basics of Python, Data Structures, and Algorithms.
+- Math 101 covers Linear Algebra and Calculus.
+
+## Exams & Grading
+- Midterm exams are scheduled for the second week of October.
+- Final examinations will begin on December 1st.
+- Students must carry their College ID card to the exam hall. Smartwatches and phones are strictly prohibited.
+- The passing mark for all semester exams is 40%. A student scoring below 40% must take a re-test next semester.
+
+## Deadlines & Internal Assessments
+- The deadline to submit your primary internal assessment project is November 15th.
+- Tuition fee payment deadline is September 30th. Payments made after this date will incur a $50 late fee penalty.
+
+## General Information & Procedures
+- The college library is open 8:00 AM to 8:00 PM from Monday to Friday, and 9:00 AM to 2:00 PM on weekends.
+- For IT support (password resets, portal access), email itsupport@college.edu.
+- For hostel-related questions, please contact the Chief Warden's office located in Building B.

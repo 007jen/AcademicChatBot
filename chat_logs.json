@@ -1,0 +1,332 @@
+[
+    {
+        "timestamp": "2026-04-07 11:59:09",
+        "user_query": "Hi im jenil joshi ",
+        "intent_detected": "Out of Scope",
+        "bot_response": "I'm sorry, I don't have information regarding that. Please contact the administration."
+    },
+    {
+        "timestamp": "2026-04-07 12:00:24",
+        "user_query": "Can you help me with the syllabus ",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 12:00:35",
+        "user_query": "Exams",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 12:01:31",
+        "user_query": "hi im jenil",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 12:14:12",
+        "user_query": "hi im jenil",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 12:20:51",
+        "user_query": "hi im jenil",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 12:21:30",
+        "user_query": "hi jenil here",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 12:22:42",
+        "user_query": "hi",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 12:25:09",
+        "user_query": "hi",
+        "intent_detected": "Greeting",
+        "bot_response": "Hello! Welcome to the Academic Support Chat. My name is Chatbot. How can I assist you with your academic queries today?"
+    },
+    {
+        "timestamp": "2026-04-07 12:25:18",
+        "user_query": "my name is jenil ",
+        "intent_detected": "Greeting",
+        "bot_response": "Hello Jenil, it's great to meet you! Is there anything specific you'd like to know or discuss related to your academic progress today?"
+    },
+    {
+        "timestamp": "2026-04-07 12:25:29",
+        "user_query": "what type of questions can i ask",
+        "intent_detected": "Out of Scope",
+        "bot_response": "I'm sorry, I don't have information regarding that. Please contact the administration."
+    },
+    {
+        "timestamp": "2026-04-07 12:43:10",
+        "user_query": "Hi im jenil ",
+        "intent_detected": "Greeting",
+        "bot_response": "Hello Jenil! How can I assist you today? Are you looking for information on syllabus, exam schedule, deadlines, or something else?"
+    },
+    {
+        "timestamp": "2026-04-07 12:43:19",
+        "user_query": "how are you ",
+        "intent_detected": "Chit-Chat",
+        "bot_response": "I'm doing well, thanks for asking! However, I'm here to help you with any college-related queries you might have. Is there something specific about the syllabus, exams, or deadlines you'd like to know?"
+    },
+    {
+        "timestamp": "2026-04-07 12:43:28",
+        "user_query": "what can i ask you ?",
+        "intent_detected": "General",
+        "bot_response": "I'm here to help with questions about the college syllabus, exam schedules, deadlines, and general college rules. You can ask anything related to your studies, academic calendar, or college policies. Feel free to ask, and I'll do my best to assist you."
+    },
+    {
+        "timestamp": "2026-04-07 12:43:46",
+        "user_query": "give me something about academic calendar",
+        "intent_detected": "Exams",
+        "bot_response": "The final examinations will begin on December 1st. You can find the complete academic calendar, including exam dates and deadlines, on your student portal under the 'Academics' tab."
+    },
+    {
+        "timestamp": "2026-04-07 12:44:03",
+        "user_query": "in which college im studying?",
+        "intent_detected": "General",
+        "bot_response": "You are currently studying at this college, which does not have a specific name mentioned in our conversation. Would you like to know more about the syllabus for your courses, or perhaps the exam schedule for the semester?"
+    },
+    {
+        "timestamp": "2026-04-07 12:44:17",
+        "user_query": "exit",
+        "intent_detected": "Out of Scope",
+        "bot_response": "Thank you for visiting! If you have any college-related questions or concerns, feel free to ask about syllabus, exams, deadlines, or general college rules. Otherwise, I'm here to help with any academic queries within my knowledge base."
+    },
+    {
+        "timestamp": "2026-04-07 13:05:45",
+        "user_query": "what is BSCIt ",
+        "intent_detected": "Error",
+        "bot_response": "I am experiencing technical difficulties. Please try again."
+    },
+    {
+        "timestamp": "2026-04-07 13:06:32",
+        "user_query": "what is BSCIT",
+        "intent_detected": "General",
+        "bot_response": "I'm not sure what BSCIT stands for. However, we cover a wide range of topics related to college life. Would you like to know more about our syllabus, exam schedules, deadlines, or general college rules?"
+    },
+    {
+        "timestamp": "2026-04-07 13:06:51",
+        "user_query": "what are admission procedure",
+        "intent_detected": "General",
+        "bot_response": "To clarify, the admission procedure for the University of Mumbai usually starts in June after the results of class X/XII/Degree college are declared. You need to fill the Pre-enrollment form through the University portal and then the College online admission form on www.kessc.edu.in. For more details, you can visit the Admissions link on the college website or check the Notice section for the Schedule of Admission."
+    },
+    {
+        "timestamp": "2026-04-07 13:07:11",
+        "user_query": "which UG courses does the KES offeres",
+        "intent_detected": "General",
+        "bot_response": "The provided knowledge base does not detail undergraduate courses. However, you may refer to KES' Shroff College's official website for information on the courses that they offer. Alternatively, you can check the \"Admission\" section of their website, or contact the administration for a complete list of the UG courses."
+    },
+    {
+        "timestamp": "2026-04-07 13:07:39",
+        "user_query": "give information about Kes college",
+        "intent_detected": "General",
+        "bot_response": "KES' Shroff College is a leading educational institution in India. For more information, please visit https://kessc.edu.in/about-kes-shroff-college/"
+    },
+    {
+        "timestamp": "2026-04-07 13:07:52",
+        "user_query": "give information about Kes college in breif",
+        "intent_detected": "General",
+        "bot_response": "KES Shroff College is a well-established institution offering undergraduate and graduate programs. Their Bachelor of Science in Information Technology (BSCIT) program is one of their key courses."
+    },
+    {
+        "timestamp": "2026-04-07 13:08:10",
+        "user_query": "who is pricipal of this college",
+        "intent_detected": "General",
+        "bot_response": "According to our knowledge base, the principal of KES' Shroff College is Dr. G. Ramachandran."
+    },
+    {
+        "timestamp": "2026-04-07 13:08:25",
+        "user_query": "and current principla ??",
+        "intent_detected": "General",
+        "bot_response": "Under the leadership of Dr. (Mrs.) L. Bhushan, the current principal."
+    },
+    {
+        "timestamp": "2026-04-07 13:15:27",
+        "user_query": "what It courses does this college offers",
+        "intent_detected": "Syllabus",
+        "bot_response": "The college offers a BCA program approved by AICTE and also two new programmes from 2020-21: B.Sc. Data Science and M.Sc. Data Science, and from 2021-22: M.Sc. Artificial Intelligence. Additionally, B.Sc. Artificial Intelligence is introduced for Academic year 2024-25."
+    },
+    {
+        "timestamp": "2026-04-07 13:16:24",
+        "user_query": "which one can i opt give me its eligibility critera",
+        "intent_detected": "General",
+        "bot_response": "You can opt for the First Year Degree course. You need to have passed the XII Std. examination of the Maharashtra Board of Higher Secondary Education or its equivalent from any recognized Board and secure not less than [insert specific percentage]"
+    },
+    {
+        "timestamp": "2026-04-07 13:16:57",
+        "user_query": "what It courses does this college offers",
+        "intent_detected": "Syllabus",
+        "bot_response": "The college offers the following undergraduate and postgraduate Information Technology courses:\n   1. B.Sc. Data Science (introduced from Academic year 2020-21)\n   2. M.Sc. Data Science (introduced from Academic year 2020-21)\n   3. M.Sc. Artificial Intelligence (introduced from Academic year 2021-22)\n   4. B.Sc. Artificial Intelligence (introduced from Academic year 2024-25)\n   The BCA program offered by the institute is approved by AICTE."
+    },
+    {
+        "timestamp": "2026-04-07 13:17:19",
+        "user_query": "what is required percentag in math in std 12th to opt for bscit ?",
+        "intent_detected": "General",
+        "bot_response": "To opt for BSCIT, you need to have passed the XII Std. examination of the Maharashtra Board of Higher Secondary Education or its equivalent from any recognized Board and secure not less than 45% in the XII Std. examination. Note that there might be some exceptions, please refer to the KESSC website for more details."
+    },
+    {
+        "timestamp": "2026-04-07 13:20:59",
+        "user_query": "what are the rules of Mumbai university for exams",
+        "intent_detected": "General",
+        "bot_response": "Since you are a student of KES Shroff College, which is affiliated with the University of Mumbai, here are some general rules of the University regarding exams:\n\n* The University of Mumbai follows a semester-based evaluation system for undergraduate and graduate programs.\n* The minimum requirement to pass a semester in regular and re-appear examinations is to secure a minimum of 37.5% marks in aggregate, with no marks less than 10%, for a theory paper. However, for practical, viva-voce and oral exams, the minimum marks are 25, 20, and 25 respectively.\n\nPlease note that these rules might be subject to change, and specific rules may vary for different programs and departments. For detailed and up-to-date information, please refer to the University of Mumbai's official website or contact the university administration directly."
+    },
+    {
+        "timestamp": "2026-04-07 15:59:45",
+        "user_query": "hi im jenil joshi frommTYBBSCIT -C",
+        "intent_detected": "Greeting",
+        "bot_response": "Hello Jenil, welcome to our Academic Support Chatbot! We're here to help you with any college-related queries. To get started, could you please ask about your syllabus, exams, deadlines, or general college rules, such as the TY BScIT course curriculum or academic deadlines?"
+    },
+    {
+        "timestamp": "2026-04-07 20:25:36",
+        "user_query": "hi im a student ",
+        "intent_detected": "Greeting",
+        "bot_response": "Hi! Welcome to our college. I'm here to assist you with any academic-related questions or concerns. How can I help you today?"
+    },
+    {
+        "timestamp": "2026-04-07 20:26:00",
+        "user_query": "can you tell me courses which KES shroff colleges provides",
+        "intent_detected": "General",
+        "bot_response": "KES' Shroff College provides the following faculties:\n  \u2022 Faculty of Arts\n  \u2022 Faculty of Commerce\n  \u2022 Faculty of Science\n\nNote that specific course details might be available on the college website or through the administration."
+    },
+    {
+        "timestamp": "2026-04-07 20:26:54",
+        "user_query": "can you provide the programmes offered by college",
+        "intent_detected": "General",
+        "bot_response": "The college offers various programmes. Here are some of the undergraduate and postgraduate programmes:\n   * Undergraduate programmes:\n     1. B.Sc. Information Technology\n     2. B.Sc. Data Science\n     3. B.Sc. Artificial Intelligence\n     4. BCA\n   * Postgraduate programmes:\n     1. M.Sc. Information Technology\n     2. M.Sc. Data Science\n     3. M.Sc. Artificial Intelligence\n     4. B.Sc. in Data Science and a new B.Sc. in Artificial Intelligence have been introduced recently.\n   Additionally, the college offers 21 value-added certificate courses."
+    },
+    {
+        "timestamp": "2026-04-07 20:27:23",
+        "user_query": "according to university norms what is eligibitly critera for MSC.it",
+        "intent_detected": "General",
+        "bot_response": "Sorry, I don't have information regarding the eligibility criteria for MS.c. it as that information is not available in our knowledge base. Please contact the administration."
+    },
+    {
+        "timestamp": "2026-04-07 20:28:50",
+        "user_query": "according to university norms what is eligibitly critera for MSC.it",
+        "intent_detected": "General",
+        "bot_response": "I'm sorry, I don't have information regarding the eligibility criteria for MSC(IT) according to University norms. Please contact the administration."
+    },
+    {
+        "timestamp": "2026-04-07 20:29:06",
+        "user_query": "what role does mumbai university plays",
+        "intent_detected": "General",
+        "bot_response": "Mumbai University plays a crucial role in providing affiliation to colleges, such as KES Shroff College. It is the governing body that oversees the academic activities, exams, and assessments of these affiliated colleges. The university is responsible for granting autonomy to colleges, such as KES Shroff College, which allows them to make decisions on their own academic matters."
+    },
+    {
+        "timestamp": "2026-04-07 20:30:56",
+        "user_query": "hi BSCit student here",
+        "intent_detected": "Greeting",
+        "bot_response": "Hello! Welcome to KES Shroff College. How can I assist you with any college-related matters today?"
+    },
+    {
+        "timestamp": "2026-04-07 20:31:21",
+        "user_query": "so i want to ask what subjects does kes teaches in bscit",
+        "intent_detected": "General",
+        "bot_response": "I don't have explicit information about the subjects taught in the BSCIT course at KES Shroff College. However, according to the faculty sections in the college website, KES Shroff College has departments for Arts, Commerce, and Science. Please note, however, I don't have more detailed information about specific courses within the science faculty or BSCIT program if it exists at your institution. For accurate information, you may contact the administration or refer to the college's official BSCIT program website."
+    },
+    {
+        "timestamp": "2026-04-07 20:32:05",
+        "user_query": "what programmes does the college provides",
+        "intent_detected": "General",
+        "bot_response": "The college offers various programmes. For undergraduate programmes, the college offers:\n   * B.Sc. Information Technology\n   * B.Sc. Data Science\n   * B.Sc. Artificial Intelligence\n   * Bachelor of Computer Application\n   * BCA is approved by AICTE\n\n   For post-graduate programmes, the college offers:\n   * M.Sc. Information Technology\n   * M.Sc. Data Science\n   * M.Sc. Artificial Intelligence\n   For more information, you can visit the college's website or contact the administration."
+    },
+    {
+        "timestamp": "2026-04-08 15:19:19",
+        "user_query": "hi im jenil",
+        "intent_detected": "Greeting",
+        "bot_response": "Hello Jenil! I'm here to help you with any questions or concerns you may have about our college. What brings you here today? Do you have any questions about the syllabus, exams, deadlines, or perhaps something else related to college?"
+    },
+    {
+        "timestamp": "2026-04-08 15:19:39",
+        "user_query": "i have few doubts but not sure what shall i ask",
+        "intent_detected": "General",
+        "bot_response": "You can ask me about the college syllabus, exams, deadlines, or general college rules and regulations. For example, you can ask me about course details, exam schedules, important dates, attendance policies, or any other academic-related queries. Go ahead and ask me anything you'd like, and I'll do my best to help!"
+    },
+    {
+        "timestamp": "2026-04-08 15:20:00",
+        "user_query": "give me some information regarding the kes shroff college",
+        "intent_detected": "General",
+        "bot_response": "\nKES' Shroff College is a renowned institution, but I can only provide information from the given knowledge base. \n\nFrom what I found:\n\n* KES' Shroff College has a dedicated Department of Information Technology, Data Science.\nIf you'd like to know more about their courses or programs, feel free to ask. I'll be happy to help.\n"
+    },
+    {
+        "timestamp": "2026-04-08 15:20:17",
+        "user_query": "what is mumbai university ",
+        "intent_detected": "General",
+        "bot_response": "Mumbai University, also known as the University of Mumbai, is a public research university located in Mumbai, India. It was established in 1857 and is one of the largest universities in India, with over 140 affiliated colleges and more than 700,000 students. The university offers a wide range of undergraduate and postgraduate programs in various fields, including arts, sciences, commerce, and professional courses. Mumbai University is recognized by the University Grants Commission (UGC) and is accredited by the National Assessment and Accreditation Council (NAAC)."
+    },
+    {
+        "timestamp": "2026-04-08 15:20:31",
+        "user_query": "what programmes does the Kes shroff college offers",
+        "intent_detected": "Syllabus",
+        "bot_response": "According to the knowledge base, Kes Shroff College offers the following programmes:\n   * B.Sc. Data Science\n   * M.Sc. Data Science\n   * M.Sc. Artificial Intelligence\n   * B.Sc. Artificial Intelligence (introduced from the academic year 2024-25)\n   * BCA (approved by AICTE)\n   Additionally, the college offers 21 value-added certificate courses."
+    },
+    {
+        "timestamp": "2026-04-08 15:20:48",
+        "user_query": "what is BCA",
+        "intent_detected": "General",
+        "bot_response": "\nThe Bachelor of Computer Applications (BCA) is a 3-year undergraduate course offered by our college, that focuses on providing in-depth knowledge of computer applications, software development, and information technology. The BCA program at our institute is approved by AICTE.\n"
+    },
+    {
+        "timestamp": "2026-04-08 15:21:14",
+        "user_query": "what is syllabus of 1st year of BCA",
+        "intent_detected": "Syllabus",
+        "bot_response": "`For the BCA programme offered by the institute, the syllabus for the 1st year includes fundamental concepts of computer programming, data structures, and other courses designed to provide students with a solid foundation.\n\n* Course details as per the BCA course are not explicitly mentioned in the knowledge base but for reference, the BCA programme offered by the institute is approved by AICTE.\n\nPlease note, for detailed and accurate syllabus, refer to the official website of the institute or contact the respective department.`"
+    },
+    {
+        "timestamp": "2026-04-08 15:21:45",
+        "user_query": "difference between BCA and BSC.IT and what you suggest which is better",
+        "intent_detected": "General",
+        "bot_response": "We offer both Bachelor of Computer Applications (BCA) and Bachelor of Science in Information Technology (B.Sc. IT) programs.\n\nBCA is a 3-year undergraduate degree that focuses on the theoretical and practical aspects of computer applications, whereas B.Sc. IT is also a 3-year undergraduate degree that focuses on the theoretical and practical aspects of Information Technology.\n\nKey differences between the two programs:\n* BCA: Focuses on the development of software applications, database management systems, and web development. It also includes a strong foundation in mathematics and computer programming.\n* B.Sc. IT: Focuses on the study of computer systems, networks, database management, and software engineering. It also includes a strong foundation in mathematics and computer science.\n\nWe suggest choosing the program based on your interests and career goals. If you're interested in software development, database management, and web development, BCA might be the better choice. If you're interested in computer systems, networks, database management, and software engineering, B.Sc. IT might be the better choice."
+    },
+    {
+        "timestamp": "2026-04-08 15:22:46",
+        "user_query": "accordig to MU norms what is required eligibilty for admission in BCA",
+        "intent_detected": "General",
+        "bot_response": "According to the Admission Process.pdf, the eligibility for admission in BCA is a 45% mark (40% in case of reserved category) in aggregate at one and the same sitting in the XII Std. examination of the Maharashtra Board of Higher Secondary Education or its equivalent from any recognized Board."
+    },
+    {
+        "timestamp": "2026-04-08 15:23:55",
+        "user_query": "what is my name ?",
+        "intent_detected": "Chit-Chat",
+        "bot_response": "Hello! I'm happy to help you. However, I'm a college assistant, and I don't have the information about individual students on file. Would you like me to help you with something related to our college, such as the syllabus, exams, deadlines, or general college rules?"
+    },
+    {
+        "timestamp": "2026-04-08 15:25:26",
+        "user_query": "hi bhosdike",
+        "intent_detected": "Chit-Chat",
+        "bot_response": "Hello! It's nice to meet you. I'm here to help you with any questions or concerns regarding your studies at the college. How can I assist you today?"
+    },
+    {
+        "timestamp": "2026-04-08 15:26:10",
+        "user_query": "delete my last chat",
+        "intent_detected": "General",
+        "bot_response": "I'm happy to assist you with your college-related queries. You can ask me about syllabus, exams, deadlines, or general college rules like grading systems, library hours, etc."
+    },
+    {
+        "timestamp": "2026-04-08 15:26:27",
+        "user_query": "bca kya hai",
+        "intent_detected": "General",
+        "bot_response": "BCA ka full form Bachelor of Computer Application hai. Yeh ek undergraduate degree course hai jiska purpose computer science aur information technology ke fundamentals ko seekhne mein madad karna hai. BCA course ke madhyam se aapko programming languages, data structures, computer architecture, software engineering aur other-related subjects ki teaching milengi. Is course ke madhyam se aapko career options bhi milengi jaise software developer, data analyst, software engineer, etc."
+    },
+    {
+        "timestamp": "2026-04-08 15:27:13",
+        "user_query": "hindi me jawab do",
+        "intent_detected": "Greeting",
+        "bot_response": "Namaste, kaise hain aap? Main aapki madad karne ke liye yahaan hoon. Chalo hamaare college ki kathaein sunaen. Kya aap hamaare college ki syllabus, exam, deadline ya anya rules ke baare mein poochna chahte hain?"
+    },
+    {
+        "timestamp": "2026-04-08 15:27:20",
+        "user_query": "hindi text",
+        "intent_detected": "Out of Scope",
+        "bot_response": "I'm happy to help you with any college-related queries, but I'm not trained to translate Hindi text. Is there anything else I can assist you with regarding college programs, syllabus, or general rules?"
+    }
+]
